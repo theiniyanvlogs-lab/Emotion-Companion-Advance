@@ -1,0 +1,5 @@
+{
+  "name": "Emotion Companion",
+  "description": "A friendly mood support app with an animated cartoon companion that provides motivational messages and calming tips based on your emotions.",
+  "requestFramePermissions": ["microphone"]
+}
